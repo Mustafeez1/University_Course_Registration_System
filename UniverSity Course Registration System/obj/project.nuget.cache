@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "SsyYNLFhReU=",
+  "success": true,
+  "projectFilePath": "/Users/mustafeezullakhansuryazi/Desktop/assesmentquestionboilerplate/UniverSity Course Registration System/UniverSity Course Registration System/UniverSity Course Registration System.csproj",
+  "expectedPackageFiles": [
+    "/Users/mustafeezullakhansuryazi/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/mustafeezullakhansuryazi/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/mustafeezullakhansuryazi/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.22/microsoft.netcore.app.host.osx-arm64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
